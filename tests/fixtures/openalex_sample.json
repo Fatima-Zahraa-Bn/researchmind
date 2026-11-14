@@ -1,0 +1,11 @@
+{"meta": {"count": 2}, "results": [
+ {"id": "https://openalex.org/W0000000001", "doi": "https://doi.org/10.0000/FIXTURE.001",
+  "title": "Fixture paper on vision language action policies",
+  "publication_year": 2024, "cited_by_count": 42,
+  "primary_location": {"source": {"display_name": "Fixture Venue"}},
+  "locations": [{"landing_page_url": "https://arxiv.org/abs/2400.00001v2"}],
+  "authorships": [{"author": {"display_name": "A. Author"}}, {"author": {"display_name": "B. Author"}}],
+  "abstract_inverted_index": {"This": [0], "fixture": [1], "abstract": [2], "describes": [3], "policies.": [4]}},
+ {"id": "https://openalex.org/W0000000002", "doi": null, "title": "",
+  "publication_year": 2020, "authorships": [], "abstract_inverted_index": null}
+]}

@@ -1,0 +1,17 @@
+sources: [openalex, arxiv]
+max_results_per_source: 15
+max_papers: 20            # after dedup + ranking
+request_timeout_s: 30
+max_retries: 3
+min_interval_s: 1.0       # simple rate limit between calls to the same API
+cache_dir: ${RESEARCHMIND_DATA_DIR:-data}/cache
+chunking:
+  chunk_size_words: 180
+  overlap_words: 40
+embeddings:
+  # "hashing" works offline with no extra install; "sentence_transformers" needs `pip install .[embeddings]`
+  backend: hashing
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  dim: 384
+retrieval:
+  top_k: 8

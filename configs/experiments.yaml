@@ -1,0 +1,7 @@
+strategies:
+  single_agent: { description: "One LLM with the same retrieval corpus and tools" }
+  hierarchical: { description: "Supervisor routes planner/literature/analyst/reviewer/synthesis with bounded revisions" }
+  # sequential, debate and adaptive are planned for Phase 5
+demo_question: >-
+  How do Vision-Language-Action models compare with modular perception, planning and
+  control pipelines for robotic manipulation?

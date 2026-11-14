@@ -1,0 +1,23 @@
+# LLM providers. ${VAR} and ${VAR:-default} are expanded from the environment.
+default_provider: ${RESEARCHMIND_PROVIDER:-ollama}
+providers:
+  openai:
+    kind: openai_compatible
+    base_url: ${OPENAI_BASE_URL:-https://api.openai.com/v1}
+    api_key: ${OPENAI_API_KEY:-}
+    model: ${OPENAI_MODEL:-gpt-4o-mini}
+    temperature: 0.2
+    max_tokens: 2048
+    timeout_s: 120
+    # USD per 1M tokens, used only for cost estimates in traces
+    price_input_per_mtok: 0.15
+    price_output_per_mtok: 0.60
+  ollama:
+    kind: ollama
+    base_url: ${OLLAMA_BASE_URL:-http://localhost:11434}
+    model: ${OLLAMA_MODEL:-llama3.1:8b}
+    temperature: 0.2
+    max_tokens: 2048
+    timeout_s: 300
+    price_input_per_mtok: 0.0
+    price_output_per_mtok: 0.0

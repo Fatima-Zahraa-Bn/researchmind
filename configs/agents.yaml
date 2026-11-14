@@ -1,0 +1,11 @@
+budget:
+  max_llm_calls: 40
+  max_tokens: 200000
+  max_seconds: 900
+  max_revisions: 2        # bounded reviewer -> supervisor revision loop
+agents:
+  planner:      { max_subquestions: 5 }
+  literature:   { queries_per_subquestion: 1 }
+  analyst:      { evidence_per_subquestion: 6 }
+  reviewer:     { block_on_severity: high }
+  synthesis:    { max_report_words: 2500 }
